@@ -137,3 +137,7 @@ git stash drop stash@{0}           # delete a specific stash
 
 #### Biggest insight: Merge is honest about history. Rebase makes history look clean but rewrites the past. Neither is universally
 better — teams pick one convention and stick to it.
+
+### Proof of work:
+
+![git logs --oneline](./images/git-logs.jpg)
