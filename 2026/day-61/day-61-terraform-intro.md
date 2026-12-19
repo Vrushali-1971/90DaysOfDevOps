@@ -1,4 +1,4 @@
-# Day 61 -- Introduction to Terraform and Your First AWS Infrastructure
+# Day 61 -- Introduction to Terraform and My First AWS Infrastructure
 
 ## Task
 I have been deploying containers, writing CI/CD pipelines, and orchestrating workloads on Kubernetes. But who creates the servers, networks, and clusters underneath? Today I start my Infrastructure as Code journey with Terraform -- the tool that lets you define, provision, and manage cloud infrastructure by writing code.
@@ -77,6 +77,9 @@ mkdir terraform-basics && cd terraform-basics
 ```
 
 Step-2. Create a file called `main.tf` with:
+
+- [main.tf](./terraform-basics/main.tf)
+
 1. A `terraform` block with `required_providers` specifying the `aws` provider
 2. A `provider "aws"` block with your region
 3. A `resource "aws_s3_bucket"` that creates a bucket with a globally unique name
